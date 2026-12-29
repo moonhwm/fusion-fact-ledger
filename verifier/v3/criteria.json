@@ -1,0 +1,134 @@
+{
+  "schema": "fusion-device-verifier-criteria/v3",
+  "version": "v3",
+  "created_at": "2026-12-30T00:15:00+08:00",
+  "iteration_commit": "9d5025b2969cc8a5275006a3f98bd1a826195ce0",
+  "remote_base_head": "37cc56c7707d363cfe8213f6f34fa323019b0e54",
+  "target_index_version": "v0.3",
+  "iteration_note": "以9d5025b2本地提交为基线的v0.3候选及其后续同字节发布迭代；远端37cc56c7与该基线同树，不使用滞后的origin/main作为内容基线。",
+  "roster_root": "/mnt/agents/work/sleepless-flower-under-sealevel",
+  "evidence_extract": {
+    "path": "/mnt/agents/work/sleepless-flower-under-sealevel/.research-cache/fusion-shanghaitech-2026-12-30-extract.json",
+    "sha256": "347d3f0f0892fd6faf129a139262a2106176621d47356b76c9cc726dcad0b410"
+  },
+  "build_script": {
+    "path": "/mnt/agents/work/sleepless-flower-under-sealevel/.research-cache/fusion-shanghaitech-2026-12-30-build.py",
+    "sha256": "c94345dc7f5c0a3b2bae0e0fadc60505b4c28e5e875415ea151e90aec4b50b5c"
+  },
+  "build_result": {
+    "path": "/mnt/agents/work/sleepless-flower-under-sealevel/.research-cache/fusion-shanghaitech-2026-12-30-build-result.json",
+    "sha256": "30c71df348eee5c564036cf41a1025c2a43cdd43549f0bc402ce78664b44b605"
+  },
+  "expected": {
+    "master_records": 22,
+    "institution_subjects": 13,
+    "source_sections": 43,
+    "status_counts": {
+      "operating": 11,
+      "under_construction": 4,
+      "installation_commissioning": 2,
+      "integrated_trial": 1,
+      "design_planned": 4
+    },
+    "sha256": {
+      "README.md": "9468ecedfd1a83e6ee6580963afb6cba44d2358eddc24ea22bf468ef43554c20",
+      "ledger/device-institute-index.md": "98e1989c4d3df78157a81d9c30fec187410b1b32e22885e505856d92e35553f3",
+      "ledger/confusion-register.md": "8dfcc5b37b50100854d0e735b146a4a29e6ecd6f2b1742f6a20ea1ceaebe1034",
+      "verifier/README.md": "f594408f7d33b2b52ee9fec012574df80b5f813e1f1c494510feefc1108c8e29",
+      "verifier/v3/verify.py": "0c021af1d11ed2a53c20a3bc5fabf5fd4059dfa891035d285af827a641462d2d"
+    },
+    "old_git_blobs": {
+      "ledger/spark-one-xinghuo.md": "c919c33f5f2c071b3b8efda1eb963ae1a6bee060",
+      "ledger/new-programs-2026.md": "b3f9b6ff6c3ff0d68e1dd3a8799de900635bc5a7",
+      "ledger/名单同步-2026-12-29.md": "07aaf01584d53660412f804e1b227b041250be1d",
+      "ledger/名单同步-2026-12-29-220217.md": "4a6e118cf541f946d96894a2a16a5dc8e50706d1",
+      "ledger/名单同步-2026-12-29-221129.md": "cc8d29060c019ffe0facf66b41cb35b5e7488e84",
+      "ledger/名单同步-2026-12-29-222008.md": "8b9f10d2680525050b927626ebe77a996b0c0951"
+    },
+    "roster_sha256": {
+      "data/plasma_career_roster.json": "4cbfd255ba12e051e045360a9eab1a82c3e973979dba3b51f6b57deaadc27434",
+      "docs/等离子体与职业相关硕士名单.md": "d72c6870a0752b768a25e65430c830882263ec728d49257c89e45efcee9d0e51",
+      "verifier/v7/verify.py": "14f8d064845353033c210b54bdd2f24f853a2023dee3ca844b2e2aa4eb09efda",
+      "scripts/build_plasma_career_roster.py": "f26dd35cc5f55fbee600b0c930fee3cb0ae97756a5ec3ec46f1fb47ec899dee2"
+    },
+    "prior_verifier_sha256": {
+      "verifier/v1/verify.py": "4f78bcf40b46c79da1ed49c08a3d4429e0ce07b4e214697d2698efb9c3731800",
+      "verifier/v1/criteria.json": "0e4ce9467198fc1e0fe051411f0c3bf55c3dc1f72e6adaa7cf336d269ef3d700",
+      "verifier/v2/verify.py": "e2e316a136ff7d48dc37399c5cdcd47ddc07ef359d7c1356de755f248982e375",
+      "verifier/v2/criteria.json": "df7dd68f58c89392a4f54f1cb1a7f1522c460b5863a9bf2dd0b5690946b010ea"
+    },
+    "prior_run_sha256": {
+      "verifier/runs/20261229T231054+0800_v1_pass_5ab6c672.json": "2caad02cf58cdcc5882e8337b4897092b0e4c16e0b6e8da4ab59512ca829d6b8",
+      "verifier/runs/20261229T232753+0800_v2_pass_6ebedfb8.json": "20d395cddab92b10b46930225cd6f934c7ff0ef3764468bb4bfd70396e64caf5"
+    },
+    "required_index_literals": [
+      "版本：**v0.3（非穷尽持续版）**",
+      "22项装置／设施、13个机构主体",
+      "本版22项主表",
+      "当前是否入22项主表",
+      "C-007～C-015、E-003",
+      "D-022 磁-惯性约束聚变能源系统关键物理技术项目",
+      "2024年实验楼实际交付状态",
+      "整台设施放电与运行状态",
+      "2026-08-28已完成评标并上网公示",
+      "1028不作为发布日期证据",
+      "GADX、LPEX、PLX与整个国家设施不得互证状态",
+      "不生成“v7通过”结论"
+    ],
+    "forbidden_count_literals": [
+      "21项装置／设施、12个机构主体",
+      "本版21项主表",
+      "当前是否入21项主表",
+      "聚变装置—依托／建设机构总索引（21项，非穷尽）",
+      "| 聚变装置—机构总索引 | **21项，持续核查** |"
+    ],
+    "required_readme_literals": [
+      "聚变装置—依托／建设机构总索引（22项，非穷尽）",
+      "防串位登记（C-001~015）",
+      "| 聚变装置—机构总索引 | **22项，持续核查** |",
+      "上科大已列D-022",
+      "E-001→E-003"
+    ],
+    "forbidden_readme_literals": [
+      "聚变装置—依托／建设机构总索引（21项，非穷尽）",
+      "C-001~014",
+      "C-001～014",
+      "**21项，持续核查**"
+    ],
+    "required_confusion_literals": [
+      "## C-015 设施在建、土建封顶、实验楼目标、部件采购与平台状态不得互证",
+      "D-022只列`under_construction`",
+      "实验楼实际交付、整台设施完成、放电与运行继续待核",
+      "采购公告日期采用2026-08-28，不采用URL路径中的1028",
+      "不自动连接硕士入口"
+    ],
+    "verifier_index_literals": [
+      "| v1 | 2026-12-29T23:10:00+08:00 |",
+      "| v2 | 2026-12-29T23:24:00+08:00 |",
+      "| v3 | 2026-12-30T00:15:00+08:00 |"
+    ],
+    "forbidden_overclaim_literals": [
+      "已经建成",
+      "已建成／有运行证据",
+      "已经放电",
+      "已经运行",
+      "已经实现聚变科学",
+      "已实现聚变科学",
+      "已交付使用",
+      "整台设施已建成",
+      "LPEX等离子体形成装置已完工"
+    ],
+    "forbidden_privacy_labels": [
+      "联系人",
+      "联系电话",
+      "手机号码",
+      "电子邮箱",
+      "身份证号",
+      "考生编号",
+      "报名号",
+      "学号",
+      "二维码",
+      "Set-Cookie"
+    ]
+  }
+}
