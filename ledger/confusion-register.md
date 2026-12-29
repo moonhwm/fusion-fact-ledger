@@ -168,3 +168,12 @@
 - **核查**：中核集团2025-03-28原文支持原子核温度1.17亿度、电子温度1.6亿度及可重复放电（S59），科技日报2025-05-29交叉百万安培亿度H模与10^20量级三乘积（S60）；中核集团2025-10-10另支持真实物理实验环境中的闭环磁控制（S61）。生态环境部2025-10-10受理项目环评（S62），2025-12-15同意七大系统改扩建环评并要求竣工后按规定验收（S63）。监管公示文件把2027年DT实验和3MA、3T、离子温度1亿度、10MW级聚变功率、10^21 m^-3·keV·s级三乘积列为规划（S64）。
 - **处置**：D-002继续归并HL-2M并保持`operating`，不新增装置；2025年实验、2026年升级、环评受理／批复、竣工验收和2027年DT规划分别保存。正式更名生效日期、升级完成与竣工验收、2026年升级后实验周期及DT实际实施继续待核。2026年8月低温系统罐区媒体线索与第三方“升级完成”表述未获官方闭环，不采用。主表保持25项、17个机构及原五类状态计数，其余24行和S01～S58不变，新增S59～S64；本切片不修改择校名单。
 - **证据**：https://www.cnnc.com.cn/cnnc/xwzx65/zhyw0/281e65f40ed240b3b4f97ffea6550338/index.html ；https://www.stdaily.com/web/gdxw/2025-05/29/content_347581.html ；http://www.cnnc.com.cn/cnnc/xwzx65/yxdt10/cf3f0be3a9894a7c80d8e0c0c0041e45/index.html ；https://www.mee.gov.cn/ywdt/gsgg/gongshi/wqgs_1/202510/t20251011_1129060.shtml ；https://www.mee.gov.cn/xxgk2018/xxgk/xxgk11/202512/t20251217_1138025.html ；https://www.mee.gov.cn/ywdt/gsgg/gongshi/wqgs_1/202510/W020251011570084473852.pdf
+
+## CFEDR第二轮评审与设计版本追加（2026-12-30）
+
+## C-022 CFEDR设计评审、工程设计活动、立项开工与建模预测不得互证
+
+- **易混说法**：第二次国际物理设计评审举行或IAEA所称工程设计活动启动可直接写成正式立项批复或实际开工；IAEA旧版参考设计与CEA／IAEA更新设计可拼接为同一组当前参数；闭环集成建模预测可写成实测结果或最终批复指标。
+- **核查**：CEA／IRFM官方参与机构页面搜索摘录支持第二次国际咨询委员会物理设计评审会议于2026-04-14至16日在合肥举行，并载更新设计8m／2.7m／20MA／6T、目标聚变功率＞2.5GW及委员会的技术连贯性评价（S65）；该页直接打开受限，未换通道绕过。IAEA落地页只作2026年第四版报告元数据（S66）；报告搜索摘录列Public／Planned／Tokamak、旧版参考设计7.8m／2.5m／15MA／6.3T和工程设计活动启动（S67）。IAEA 2026-10-22会议贡献页载更新设计8m／2.7m／6T、重复脉冲超过1小时及闭环建模预测2.9GW、Q=30、净电＞500MWe（S68）。
+- **处置**：只更新D-021并继续保持`design_planned`，不新增装置、不创建D-026。评审举行不等于项目法人确定、正式立项或开工；IAEA分类不翻译成法人或开工状态；旧版设计、更新设计、目标和建模预测分别保存，均不写成实测或最终批复指标。项目法人、正式立项批复、实际开工和更新设计正式批复基线继续待核，检索无结果不反向证明未立项。主表保持25项、17个机构及原五类状态计数，其余24行和S01～S64不变，新增S65～S68；本切片不修改择校名单。
+- **证据**：https://irfm.cea.fr/en/2026/05/participation-de-l-irfm-a-la-2e-reunion-du-comite-international-sur-la-revue-de-la-conception-physique-de-cfedr-anglais/ ；https://www.iaea.org/publications/16135/iaea-world-fusion-outlook-2026 ；https://www-pub.iaea.org/MTCD/publications/PDF/PubID-16135-26-17183E_PAT-017_web.pdf ；https://conferences.iaea.org/event/452/contributions/42919/
