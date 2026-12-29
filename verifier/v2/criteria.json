@@ -1,0 +1,122 @@
+{
+  "schema": "fusion-device-verifier-criteria/v2",
+  "version": "v2",
+  "created_at": "2026-12-29T23:24:00+08:00",
+  "iteration_commit": "f7e40bef10a609d806d62e0742f65f1970709729",
+  "target_index_version": "v0.2",
+  "iteration_note": "以f7e40bef为基线的v0.2候选及其后续同字节发布迭代；不是对v1基线的复现。",
+  "roster_root": "/mnt/agents/work/sleepless-flower-under-sealevel",
+  "evidence_extract": {
+    "path": "/mnt/agents/work/sleepless-flower-under-sealevel/.research-cache/fusion-cfedr-2026-12-29-extract.json",
+    "sha256": "079710bf0db93bafada3290d6dfa77ce23f124f9a41f14b8c40195c1f8ff49d9"
+  },
+  "count_patch_audit": {
+    "path": "/mnt/agents/work/sleepless-flower-under-sealevel/.research-cache/fusion-cfedr-2026-12-29-count-cascade-patch.json",
+    "sha256": "25a418a1dbac56ed361dcf09d0480ecb6bc408a95fa181d9f20d841543e899f8"
+  },
+  "expected": {
+    "master_records": 21,
+    "institution_subjects": 12,
+    "source_sections": 38,
+    "status_counts": {
+      "operating": 11,
+      "under_construction": 3,
+      "installation_commissioning": 2,
+      "integrated_trial": 1,
+      "design_planned": 4
+    },
+    "sha256": {
+      "README.md": "4f827eb8d40429373e705a06234e4f99a7e57a46c61262bcf85328f61622a928",
+      "ledger/confusion-register.md": "5eaf1f5f474c1cb09dfacf280f4d084ae8762e012af562348fb4dad604a44804",
+      "ledger/device-institute-index.md": "c5b0482010980c3e821bc6ae7de4369ffe83f1f9182f7e0bae18733125b94d46"
+    },
+    "old_git_blobs": {
+      "ledger/spark-one-xinghuo.md": "c919c33f5f2c071b3b8efda1eb963ae1a6bee060",
+      "ledger/new-programs-2026.md": "b3f9b6ff6c3ff0d68e1dd3a8799de900635bc5a7",
+      "ledger/名单同步-2026-12-29.md": "07aaf01584d53660412f804e1b227b041250be1d",
+      "ledger/名单同步-2026-12-29-220217.md": "4a6e118cf541f946d96894a2a16a5dc8e50706d1",
+      "ledger/名单同步-2026-12-29-221129.md": "cc8d29060c019ffe0facf66b41cb35b5e7488e84",
+      "ledger/名单同步-2026-12-29-222008.md": "8b9f10d2680525050b927626ebe77a996b0c0951"
+    },
+    "roster_sha256": {
+      "data/plasma_career_roster.json": "4cbfd255ba12e051e045360a9eab1a82c3e973979dba3b51f6b57deaadc27434",
+      "docs/等离子体与职业相关硕士名单.md": "d72c6870a0752b768a25e65430c830882263ec728d49257c89e45efcee9d0e51",
+      "verifier/v7/verify.py": "14f8d064845353033c210b54bdd2f24f853a2023dee3ca844b2e2aa4eb09efda",
+      "scripts/build_plasma_career_roster.py": "f26dd35cc5f55fbee600b0c930fee3cb0ae97756a5ec3ec46f1fb47ec899dee2"
+    },
+    "prior_verifier_sha256": {
+      "verifier/v1/verify.py": "4f78bcf40b46c79da1ed49c08a3d4429e0ce07b4e214697d2698efb9c3731800",
+      "verifier/v1/criteria.json": "0e4ce9467198fc1e0fe051411f0c3bf55c3dc1f72e6adaa7cf336d269ef3d700"
+    },
+    "required_index_literals": [
+      "版本：**v0.2（非穷尽持续版）**",
+      "21项装置／设施、12个机构主体",
+      "本版21项主表",
+      "当前是否入21项主表",
+      "C-007～C-014、E-003",
+      "项目法人：待核",
+      "仍待核**：项目法人、正式立项批复、实际开工状态",
+      "2017年“到2021年开始立项建设”是历史计划，不是实际立项记录",
+      "预计2027年建成",
+      "预计2027年运行",
+      "预计2027年底建成",
+      "目标等效Q＞2",
+      "company_self_report",
+      "support_facility",
+      "NCST≠星火一号",
+      "不生成“v7通过”结论"
+    ],
+    "forbidden_count_literals": [
+      "20项装置／设施、12个机构主体",
+      "本版20项主表",
+      "当前是否入20项主表",
+      "不列入20项主表",
+      "首版20项"
+    ],
+    "required_readme_literals": [
+      "聚变装置—依托／建设机构总索引（21项，非穷尽）",
+      "防串位登记（C-001~014）",
+      "| 聚变装置—机构总索引 | **21项，持续核查** |",
+      "E-001→E-003"
+    ],
+    "forbidden_readme_literals": [
+      "首版20项",
+      "C-001~013",
+      "C-001～013"
+    ],
+    "required_confusion_literals": [
+      "## C-014 CFEDR设计启动、设计／预研、正式立项、开工与项目法人不得互证",
+      "D-021只列`design_planned`",
+      "项目法人、正式立项批复、实际开工继续待核",
+      "科学网同题文章的真实发布日期为2025-06-26，搜索所示2026-12-16不得采用"
+    ],
+    "verifier_index_literals": [
+      "| v1 | 2026-12-29T23:10:00+08:00 |",
+      "| v2 | 2026-12-29T23:24:00+08:00 |"
+    ],
+    "forbidden_overclaim_literals": [
+      "CFEDR已正式立项",
+      "CFEDR已经正式立项",
+      "CFEDR已开工",
+      "CFEDR已经开工",
+      "CFETR已正式立项",
+      "CFETR已经正式立项",
+      "CFETR已开工",
+      "CFETR已经开工",
+      "CFEDR项目法人为",
+      "CFETR项目法人为"
+    ],
+    "forbidden_privacy_labels": [
+      "联系人",
+      "联系电话",
+      "手机号码",
+      "电子邮箱",
+      "身份证号",
+      "考生编号",
+      "报名号",
+      "学号",
+      "二维码",
+      "Set-Cookie"
+    ]
+  }
+}

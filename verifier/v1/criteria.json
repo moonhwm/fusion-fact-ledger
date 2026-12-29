@@ -1,0 +1,49 @@
+{
+  "schema": "fusion-device-verifier-criteria/v1",
+  "version": "v1",
+  "iteration_commit": "f7e40bef10a609d806d62e0742f65f1970709729",
+  "expected": {
+    "master_records": 20,
+    "institution_subjects": 12,
+    "source_sections": 34,
+    "status_counts": {
+      "operating": 11,
+      "under_construction": 3,
+      "installation_commissioning": 2,
+      "integrated_trial": 1,
+      "design_planned": 3
+    },
+    "sha256": {
+      "README.md": "4512f3e843885577fe15ccfca00bd1ffe258384965a398b0a7e98c05f0067b7f",
+      "ledger/confusion-register.md": "182bc424d31d57ef0588a6a7acfe2b9eed3f365881898a8ee3cba7238f0654cf",
+      "ledger/device-institute-index.md": "02b7cc85f30310f30e22c45cbc6597ed2aa18d102c10843e33379034acb659b8"
+    },
+    "old_git_blobs": {
+      "ledger/spark-one-xinghuo.md": "c919c33f5f2c071b3b8efda1eb963ae1a6bee060",
+      "ledger/new-programs-2026.md": "b3f9b6ff6c3ff0d68e1dd3a8799de900635bc5a7",
+      "ledger/名单同步-2026-12-29.md": "07aaf01584d53660412f804e1b227b041250be1d",
+      "ledger/名单同步-2026-12-29-220217.md": "4a6e118cf541f946d96894a2a16a5dc8e50706d1",
+      "ledger/名单同步-2026-12-29-221129.md": "cc8d29060c019ffe0facf66b41cb35b5e7488e84",
+      "ledger/名单同步-2026-12-29-222008.md": "8b9f10d2680525050b927626ebe77a996b0c0951"
+    },
+    "roster_sha256": {
+      "data/plasma_career_roster.json": "4cbfd255ba12e051e045360a9eab1a82c3e973979dba3b51f6b57deaadc27434",
+      "docs/等离子体与职业相关硕士名单.md": "d72c6870a0752b768a25e65430c830882263ec728d49257c89e45efcee9d0e51",
+      "verifier/v7/verify.py": "14f8d064845353033c210b54bdd2f24f853a2023dee3ca844b2e2aa4eb09efda",
+      "scripts/build_plasma_career_roster.py": "f26dd35cc5f55fbee600b0c930fee3cb0ae97756a5ec3ec46f1fb47ec899dee2"
+    },
+    "required_index_literals": [
+      "20项装置／设施、12个机构主体",
+      "预计2027年建成",
+      "预计2027年运行",
+      "预计2027年底建成",
+      "目标等效Q＞2",
+      "company_self_report",
+      "CFQS-T／CFQS",
+      "support_facility",
+      "NCST≠星火一号",
+      "不生成“v7通过”结论"
+    ],
+    "forbidden_privacy_labels": ["联系人", "联系电话", "手机号码", "电子邮箱", "身份证号", "考生编号", "报名号", "学号", "二维码", "Set-Cookie"]
+  }
+}
