@@ -26,7 +26,7 @@ ledger/
   spark-one-xinghuo.md         星火一号（南昌瑶湖科学岛）项目档案
   confusion-register.md        防串位登记（C-001~006）＋勘误登记（E-001→E-002 链）
   new-programs-2026.md         2026 新增聚变院校盘查台账（8 实体六轮核查，转触发式维护）
-  名单同步-2026-12-29.md       择校名单正式验收统计镜像（478条／176机构；含范围边界）
+  名单同步-*.md               按正式验收留存的统计镜像（历史快照不回改）
 ```
 
 ## 挂账队列
@@ -39,7 +39,7 @@ ledger/
 ## 关联
 
 - 择校评分系统 `sleepless-flower-under-sealevel` 的 fusion 核查分站可从本仓取数；本仓是事实层，评分权重归彼仓。
-- 2026-12-29统计镜像的正式事实源为该仓`data/plasma_career_roster.json`；本仓不复制完整名单，不写回该仓。
+- 各统计镜像的正式事实源为该仓`data/plasma_career_roster.json`；本仓不复制完整名单，不写回该仓，历史快照按验收时点保留。
 
 ## 免责
 
