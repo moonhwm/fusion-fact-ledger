@@ -1,0 +1,1650 @@
+{
+  "schema": "fusion-device-verifier-run/v6",
+  "timestamp": "2026-12-30T03:14:14.965+08:00",
+  "started_at": "2026-12-30T03:14:09.150+08:00",
+  "version": "v6",
+  "iteration_commit": "25d3f5e2d98ce02b62b98fac9eaa85300e2bc9d1",
+  "remote_base_head": "25d3f5e2d98ce02b62b98fac9eaa85300e2bc9d1",
+  "command": "python3 verifier/v6/verify.py",
+  "exit_code": 0,
+  "duration_ms": 5814.332,
+  "status": "PASS",
+  "checks_total": 298,
+  "checks_passed": 298,
+  "checks_failed": 0,
+  "errors": [],
+  "values": {
+    "repository_head": "25d3f5e2d98ce02b62b98fac9eaa85300e2bc9d1",
+    "target_index_version": "v0.6",
+    "master_records": 23,
+    "institution_subjects": 14,
+    "source_sections": 50,
+    "status_counts": {
+      "operating": 12,
+      "installation_commissioning": 2,
+      "under_construction": 4,
+      "integrated_trial": 1,
+      "design_planned": 4
+    },
+    "support_facilities": 2,
+    "d023_status": "operating",
+    "d021_status": "design_planned",
+    "new_sources_checked": [
+      "S48",
+      "S49",
+      "S50"
+    ],
+    "legacy_master_rows_checked": 22,
+    "legacy_sources_checked": 47,
+    "old_blobs_checked": 6,
+    "roster_files_checked": 4,
+    "prior_verifier_files_checked": 10,
+    "prior_runs_checked": 10,
+    "criteria_sha256": "7451ddb7b5b27072c19ce79eb9cfa4845ae9e45ce69d9ea87a9aa269650c45f9"
+  },
+  "checks": [
+    {
+      "name": "exists:README.md",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:ledger/device-institute-index.md",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:ledger/confusion-register.md",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:verifier/README.md",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:verifier/v6/criteria.json",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:verifier/v6/verify.py",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:verifier/runs/20261229T231054+0800_v1_pass_5ab6c672.json",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:verifier/runs/20261229T232753+0800_v2_pass_6ebedfb8.json",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:verifier/runs/20261230T001622+0800_v3_pass_e8356312.json",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:verifier/runs/20261230T001730+0800_v3_pass_f7d1f74a.json",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:verifier/runs/20261230T010757+0800_v4_fail_ebc02434.json",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:verifier/runs/20261230T011424+0800_v4_pass_89a1be69.json",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:verifier/runs/20261230T011532+0800_v4_pass_fd36db8c.json",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:verifier/runs/20261230T020529+0800_v5_pass_a8e619af.json",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:verifier/runs/20261230T020558+0800_v5_pass_b7c4e6b7.json",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:verifier/runs/20261230T031327+0800_v6_fail_2ef7b0f1.json",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "iteration_sha256:README.md",
+      "passed": true,
+      "actual": "df4f1cadb29f4074ad780b4eb9b11169cb5db57a2224800a4c830756a64c5840"
+    },
+    {
+      "name": "iteration_sha256:ledger/device-institute-index.md",
+      "passed": true,
+      "actual": "f419d3e2cbe315f1359520370c35041f24308aac0c10f86b52284bc652c86471"
+    },
+    {
+      "name": "iteration_sha256:ledger/confusion-register.md",
+      "passed": true,
+      "actual": "7abc3441c39fa18d5182acb6f93849fe6070bd722ba6a5cc8f38aa9ee4258a5f"
+    },
+    {
+      "name": "iteration_sha256:verifier/README.md",
+      "passed": true,
+      "actual": "afdff13249e8a7df14eafcf5d77ffbaf881df1efa910e63387d0151d60874cc4"
+    },
+    {
+      "name": "iteration_sha256:verifier/v6/verify.py",
+      "passed": true,
+      "actual": "bbfdb09389af6ab82737f0c5d2ee768890fa8915d170561c1c46380375fdeab6"
+    },
+    {
+      "name": "evidence_extract_exists",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "evidence_extract_sha256",
+      "passed": true,
+      "actual": "c4d4bf398a665ba6760d6ce7f9eb1aac744ea4ed9d0558efde5904c2f4365ccb"
+    },
+    {
+      "name": "build_script_exists",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "build_script_sha256",
+      "passed": true,
+      "actual": "40f8a32dace9ded5bdd08807f6cadd33cc4361b74531f301fe024c548f3629c6"
+    },
+    {
+      "name": "build_result_exists",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "build_result_sha256",
+      "passed": true,
+      "actual": "33fce1e50c897bfe4a1fdad2b4a2d19787be26ee11e6ce329b4b73cf6d9013c0"
+    },
+    {
+      "name": "build_result_status",
+      "passed": true,
+      "actual": "built"
+    },
+    {
+      "name": "build_result_record",
+      "passed": true,
+      "actual": "D-023"
+    },
+    {
+      "name": "build_result_decision",
+      "passed": true,
+      "actual": "new_record_operating"
+    },
+    {
+      "name": "build_result_base",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "build_result_tree",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "build_result_remote_base",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "build_result_counts",
+      "passed": true,
+      "actual": {
+        "master_records": 23,
+        "institution_subjects": 14,
+        "source_sections": 50,
+        "operating": 12,
+        "design_planned": 4
+      }
+    },
+    {
+      "name": "build_output_current:device-institute-index.md",
+      "passed": true,
+      "actual": "f419d3e2cbe315f1359520370c35041f24308aac0c10f86b52284bc652c86471"
+    },
+    {
+      "name": "build_output_current:README.md",
+      "passed": true,
+      "actual": "df4f1cadb29f4074ad780b4eb9b11169cb5db57a2224800a4c830756a64c5840"
+    },
+    {
+      "name": "build_output_current:confusion-register.md",
+      "passed": true,
+      "actual": "7abc3441c39fa18d5182acb6f93849fe6070bd722ba6a5cc8f38aa9ee4258a5f"
+    },
+    {
+      "name": "extract_base_commit",
+      "passed": true,
+      "actual": "25d3f5e2d98ce02b62b98fac9eaa85300e2bc9d1"
+    },
+    {
+      "name": "extract_base_tree",
+      "passed": true,
+      "actual": "81fda045d10a94e939f32de6e42a490763c9a46c"
+    },
+    {
+      "name": "extract_remote_base_commit",
+      "passed": true,
+      "actual": "25d3f5e2d98ce02b62b98fac9eaa85300e2bc9d1"
+    },
+    {
+      "name": "extract_decision_record",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "extract_decision_action",
+      "passed": true,
+      "actual": "new_record_operating"
+    },
+    {
+      "name": "extract_decision_counts",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "extract_pending_fields",
+      "passed": true,
+      "actual": [
+        "首次点亮后的最新实验周期、等离子体参数与重复运行记录待核",
+        "首次等离子体及相关性能的独立论文或第三方复现待核"
+      ]
+    },
+    {
+      "name": "extract_review_date",
+      "passed": true,
+      "actual": "2027-06-30"
+    },
+    {
+      "name": "extract_privacy_whitelist",
+      "passed": true,
+      "actual": {
+        "selection_only": true,
+        "raw_html_archived": false,
+        "raw_pdf_archived": false,
+        "personal_or_contact_fields_retained": false,
+        "unexpected_fields_retained": false
+      }
+    },
+    {
+      "name": "master_row_count",
+      "passed": true,
+      "actual": 23
+    },
+    {
+      "name": "master_ids_sequential",
+      "passed": true,
+      "actual": [
+        "D-001",
+        "D-002",
+        "D-003",
+        "D-004",
+        "D-005",
+        "D-006",
+        "D-007",
+        "D-008",
+        "D-009",
+        "D-010",
+        "D-011",
+        "D-012",
+        "D-013",
+        "D-014",
+        "D-015",
+        "D-016",
+        "D-017",
+        "D-018",
+        "D-019",
+        "D-020",
+        "D-021",
+        "D-022",
+        "D-023"
+      ]
+    },
+    {
+      "name": "institution_subject_count_literal",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "source_section_count",
+      "passed": true,
+      "actual": 50
+    },
+    {
+      "name": "source_ids_sequential",
+      "passed": true,
+      "actual": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30",
+        "S31",
+        "S32",
+        "S33",
+        "S34",
+        "S35",
+        "S36",
+        "S37",
+        "S38",
+        "S39",
+        "S40",
+        "S41",
+        "S42",
+        "S43",
+        "S44",
+        "S45",
+        "S46",
+        "S47",
+        "S48",
+        "S49",
+        "S50"
+      ]
+    },
+    {
+      "name": "source_url_count_unique",
+      "passed": true,
+      "actual": 50
+    },
+    {
+      "name": "retrieval_dates_present",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "status_definition:operating",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "status_definition:under_construction",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "status_definition:installation_commissioning",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "status_definition:integrated_trial",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "status_definition:design_planned",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "status_sum_23",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "master_rows_exactly_one_status",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "master_status_counts_recomputed",
+      "passed": true,
+      "actual": {
+        "operating": 12,
+        "installation_commissioning": 2,
+        "under_construction": 4,
+        "integrated_trial": 1,
+        "design_planned": 4
+      }
+    },
+    {
+      "name": "master_support_facility_two",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "craft_non_tokamak",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "cfqs_split",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "best_roles_and_target",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "hh170_planning_q2",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "sunist2_single_cooperative_row",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "ntst_ctrfr_no_fusion_boundary",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:版本：**v0.6（非穷尽持续版）**",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:23项装置／设施、14个机构主体",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:本版23项主表",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:当前是否入23项主表",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:C-007～C-018、E-003～E-004",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:S39～S50检索日期为2026-12-30",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:| D-023 | 诺瓦一号 |",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:只登记有首次等离子体证据，不表示检索时刻正在放电",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:首次等离子体不等于聚变反应、点火、净能量增益或发电",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:| P1 | 瀚海聚能、东昇聚变 |",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:HL-2M已归并D-002",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:不生成“v7通过”结论",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "old_count_cascade_absent",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "readme_required:聚变装置—依托／建设机构总索引（23项，非穷尽）",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "readme_required:防串位登记（C-001~018）",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "readme_required:E-001→E-004 链",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "readme_required:| 聚变装置—机构总索引 | **23项，持续核查** |",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "readme_required:诺瓦一号新增D-023",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "readme_required:HL-2M仍归并D-002",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "readme_old_ranges_absent",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "confusion_required:## C-018 诺瓦一号首次等离子体点亮不等于聚变反应、点火、净能量增益或发电",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_required:新增D-023诺瓦一号并列`operating`",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_required:不表示检索时刻正在放电",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_required:公司性能与路线保存为`company_self_report`",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_required:本切片不连接硕士入口",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "verifier_index_required:| v1 |",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "verifier_index_required:| v2 |",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "verifier_index_required:| v3 |",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "verifier_index_required:| v4 |",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "verifier_index_required:| v5 |",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "verifier_index_required:| v6 |",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_001_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_002_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_003_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_004_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_005_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_006_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_007_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_008_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_009_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_010_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_011_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_012_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_013_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_014_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_015_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_016_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_017_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_018_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_E_001_present",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_E_002_present",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_E_003_present",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_E_004_present",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "e003_limited_not_reversed",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_legacy_byte_prefix_unchanged",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_only_nova_first_plasma_appended",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "verifier_index_append_only",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "run_index_append_only",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "baseline_master_row_count_22",
+      "passed": true,
+      "actual": 22
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-001",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-002",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-003",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-004",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-005",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-006",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-007",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-008",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-009",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-010",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-011",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-012",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-013",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-014",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-015",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-016",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-017",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-018",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-019",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-020",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-021",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_master_row_unchanged:D-022",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "d002_row_frozen_operating",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "baseline_source_count_47",
+      "passed": true,
+      "actual": 47
+    },
+    {
+      "name": "legacy_source_unchanged:S01",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S02",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S03",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S04",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S05",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S06",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S07",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S08",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S09",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S10",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S11",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S12",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S13",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S14",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S15",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S16",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S17",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S18",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S19",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S20",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S21",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S22",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S23",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S24",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S25",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S26",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S27",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S28",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S29",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S30",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S31",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S32",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S33",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S34",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S35",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S36",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S37",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S38",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S39",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S40",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S41",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S42",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S43",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S44",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S45",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S46",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "legacy_source_unchanged:S47",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "d023_exactly_once",
+      "passed": true,
+      "actual": 1
+    },
+    {
+      "name": "d023_cell_count",
+      "passed": true,
+      "actual": 7
+    },
+    {
+      "name": "d023_id_name",
+      "passed": true,
+      "actual": [
+        "D-023",
+        "诺瓦一号"
+      ]
+    },
+    {
+      "name": "d023_institution_role",
+      "passed": true,
+      "actual": "诺瓦聚变能源科技（上海）有限公司（研发／建设／实验）"
+    },
+    {
+      "name": "d023_device_type",
+      "passed": true,
+      "actual": "场反位形（FRC）核心验证装置／FRC-SMR前期实验装置"
+    },
+    {
+      "name": "d023_status_exact",
+      "passed": true,
+      "actual": "**已建成／有运行证据**（2026-12-29）：公司12月29日宣布第一代核心验证装置首次等离子体点亮并进入物理实验阶段；人民网同日报道高速相机捕捉到FRC等离子体环。只登记有首次等离子体证据，不表示检索时刻正在放电。"
+    },
+    {
+      "name": "d023_plan_exact",
+      "passed": true,
+      "actual": "公司规划2027年冲击1亿摄氏度，后续装置瞄准2029年氘氚等效Q＞1及2030年代前半叶50—100MW商用示范电站；均为目标。首次等离子体不等于聚变反应、点火、净能量增益或发电，最新实验周期与独立复现待核。"
+    },
+    {
+      "name": "d023_confidence_sources_exact",
+      "passed": true,
+      "actual": "confA（企业原文）＋confB（媒体交叉）；🟢 首次点亮多源一致；性能与路线为企业自述；S48／S49／S50"
+    },
+    {
+      "name": "d023_no_roster_link",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "d023_status_overclaims_absent",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "d023_plan_target_boundary",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "nova_operating_definition_boundary",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "cfedr_row_frozen_design_planned",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "hl2m_duplicate_queue_removed",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "nova_d023_not_hl2m_duplicate",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "nova_queue_split",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "nova_roster_isolated",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "new_source_ids_exact",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S48_section_present",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S48_publisher_exact",
+      "passed": true,
+      "actual": "诺瓦聚变"
+    },
+    {
+      "name": "S48_url_exact",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S48_metadata_exact",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S48_date_basis_exact",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S48_scope_exact",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S48_excerpt_exact",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S48_raw_not_archived",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S49_section_present",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S49_publisher_exact",
+      "passed": true,
+      "actual": "人民网上海频道"
+    },
+    {
+      "name": "S49_url_exact",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S49_metadata_exact",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S49_date_basis_exact",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S49_scope_exact",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S49_excerpt_exact",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S49_raw_not_archived",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S50_section_present",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S50_publisher_exact",
+      "passed": true,
+      "actual": "诺瓦聚变"
+    },
+    {
+      "name": "S50_url_exact",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S50_metadata_exact",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S50_date_basis_exact",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S50_scope_exact",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S50_excerpt_exact",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "S50_raw_not_archived",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "s48_company_first_plasma_date",
+      "passed": true,
+      "actual": "2026-12-29"
+    },
+    {
+      "name": "s49_people_crosscheck_date",
+      "passed": true,
+      "actual": "2026-12-29"
+    },
+    {
+      "name": "s50_prior_commissioning_date",
+      "passed": true,
+      "actual": "2026-12-21"
+    },
+    {
+      "name": "s48_status_scope_closed",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "s49_media_not_independent_reproduction",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "s50_not_commercial_reactor",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "nova_official_media_time_trace",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "nova_unexpected_fields_not_archived",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "nova_identity_resolution_closed",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "nova_hl2m_id_boundary",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "nova_queue_resolution",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "top3_likely_wrong_present",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "claims_register_exists",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "claims_register_sha256",
+      "passed": true,
+      "actual": "79a1ad8ff94860c5c50a67d88c1cd2a26e62b50f2cc433cc37ff57267a948a06"
+    },
+    {
+      "name": "evidence_register_result_exists",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "evidence_register_result_sha256",
+      "passed": true,
+      "actual": "1c3ea48bd35177abaefe526e93d069a7575d446e0a4054fa48e4f64d3c76ab46"
+    },
+    {
+      "name": "evidence_register_errors_empty",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "evidence_register_four_medium",
+      "passed": true,
+      "actual": {
+        "total": 4,
+        "by_confidence": {
+          "High": 0,
+          "Medium": 4,
+          "Low": 0,
+          "Conflict": 0
+        },
+        "no_public_url": 0,
+        "error_count": 0
+      }
+    },
+    {
+      "name": "deferred_source_not_in_index:https://mp.weixin.qq.com/s/w085jQGpBgwMzrshOHSvPQ",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "deferred_source_not_in_index:https://www.thepaper.cn/newsDetail_forward_34806112",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "old_blob:ledger/spark-one-xinghuo.md",
+      "passed": true,
+      "actual": "c919c33f5f2c071b3b8efda1eb963ae1a6bee060"
+    },
+    {
+      "name": "old_blob:ledger/new-programs-2026.md",
+      "passed": true,
+      "actual": "b3f9b6ff6c3ff0d68e1dd3a8799de900635bc5a7"
+    },
+    {
+      "name": "old_blob:ledger/名单同步-2026-12-29.md",
+      "passed": true,
+      "actual": "07aaf01584d53660412f804e1b227b041250be1d"
+    },
+    {
+      "name": "old_blob:ledger/名单同步-2026-12-29-220217.md",
+      "passed": true,
+      "actual": "4a6e118cf541f946d96894a2a16a5dc8e50706d1"
+    },
+    {
+      "name": "old_blob:ledger/名单同步-2026-12-29-221129.md",
+      "passed": true,
+      "actual": "cc8d29060c019ffe0facf66b41cb35b5e7488e84"
+    },
+    {
+      "name": "old_blob:ledger/名单同步-2026-12-29-222008.md",
+      "passed": true,
+      "actual": "8b9f10d2680525050b927626ebe77a996b0c0951"
+    },
+    {
+      "name": "roster_baseline:data/plasma_career_roster.json",
+      "passed": true,
+      "actual": "4cbfd255ba12e051e045360a9eab1a82c3e973979dba3b51f6b57deaadc27434"
+    },
+    {
+      "name": "roster_baseline:docs/等离子体与职业相关硕士名单.md",
+      "passed": true,
+      "actual": "d72c6870a0752b768a25e65430c830882263ec728d49257c89e45efcee9d0e51"
+    },
+    {
+      "name": "roster_baseline:verifier/v7/verify.py",
+      "passed": true,
+      "actual": "14f8d064845353033c210b54bdd2f24f853a2023dee3ca844b2e2aa4eb09efda"
+    },
+    {
+      "name": "roster_baseline:scripts/build_plasma_career_roster.py",
+      "passed": true,
+      "actual": "f26dd35cc5f55fbee600b0c930fee3cb0ae97756a5ec3ec46f1fb47ec899dee2"
+    },
+    {
+      "name": "prior_verifier_unchanged:verifier/v1/verify.py",
+      "passed": true,
+      "actual": "4f78bcf40b46c79da1ed49c08a3d4429e0ce07b4e214697d2698efb9c3731800"
+    },
+    {
+      "name": "prior_verifier_unchanged:verifier/v1/criteria.json",
+      "passed": true,
+      "actual": "0e4ce9467198fc1e0fe051411f0c3bf55c3dc1f72e6adaa7cf336d269ef3d700"
+    },
+    {
+      "name": "prior_verifier_unchanged:verifier/v2/verify.py",
+      "passed": true,
+      "actual": "e2e316a136ff7d48dc37399c5cdcd47ddc07ef359d7c1356de755f248982e375"
+    },
+    {
+      "name": "prior_verifier_unchanged:verifier/v2/criteria.json",
+      "passed": true,
+      "actual": "df7dd68f58c89392a4f54f1cb1a7f1522c460b5863a9bf2dd0b5690946b010ea"
+    },
+    {
+      "name": "prior_verifier_unchanged:verifier/v3/verify.py",
+      "passed": true,
+      "actual": "0c021af1d11ed2a53c20a3bc5fabf5fd4059dfa891035d285af827a641462d2d"
+    },
+    {
+      "name": "prior_verifier_unchanged:verifier/v3/criteria.json",
+      "passed": true,
+      "actual": "a8aa44feb89ba86dd461fa8dd1d45f2faa7653bd4737e006a839a6a7818f1da7"
+    },
+    {
+      "name": "prior_verifier_unchanged:verifier/v4/verify.py",
+      "passed": true,
+      "actual": "87ec2ddc0d16fe53c7fa4d49e599ec97c596fc60a7aee48a80a533b06c85e8d0"
+    },
+    {
+      "name": "prior_verifier_unchanged:verifier/v4/criteria.json",
+      "passed": true,
+      "actual": "6e84b062da802b8a7b6bbb794397a04b62d040ab64eb6259d66d649c9888315e"
+    },
+    {
+      "name": "prior_verifier_unchanged:verifier/v5/verify.py",
+      "passed": true,
+      "actual": "c425ef826f381ad0976644fdee11fe03ce2a5508a874121316d51b31044e5d79"
+    },
+    {
+      "name": "prior_verifier_unchanged:verifier/v5/criteria.json",
+      "passed": true,
+      "actual": "c165b526f7102d8e703ab594c97ec6be988579f6de405b79a2d86eb06698e60a"
+    },
+    {
+      "name": "prior_run_unchanged:verifier/runs/20261229T231054+0800_v1_pass_5ab6c672.json",
+      "passed": true,
+      "actual": "2caad02cf58cdcc5882e8337b4897092b0e4c16e0b6e8da4ab59512ca829d6b8"
+    },
+    {
+      "name": "prior_run_unchanged:verifier/runs/20261229T232753+0800_v2_pass_6ebedfb8.json",
+      "passed": true,
+      "actual": "20d395cddab92b10b46930225cd6f934c7ff0ef3764468bb4bfd70396e64caf5"
+    },
+    {
+      "name": "prior_run_unchanged:verifier/runs/20261230T001622+0800_v3_pass_e8356312.json",
+      "passed": true,
+      "actual": "339fe3e7cd263c283f9a0d7e50c930a0caebe517604331f8946be25862446f77"
+    },
+    {
+      "name": "prior_run_unchanged:verifier/runs/20261230T001730+0800_v3_pass_f7d1f74a.json",
+      "passed": true,
+      "actual": "a255713600a078f949ed7782bd85f54506c02d6bc99e24ff99d7d8a115646794"
+    },
+    {
+      "name": "prior_run_unchanged:verifier/runs/20261230T010757+0800_v4_fail_ebc02434.json",
+      "passed": true,
+      "actual": "9430b1dd77bf9f6e2e4d6b239efe14d0d80263b19554e05fb98eec2a2014333d"
+    },
+    {
+      "name": "prior_run_unchanged:verifier/runs/20261230T011424+0800_v4_pass_89a1be69.json",
+      "passed": true,
+      "actual": "65a0e19911f8e9210b4717c692b35429dda7b5c5cc51de6113ca392bdc47b275"
+    },
+    {
+      "name": "prior_run_unchanged:verifier/runs/20261230T011532+0800_v4_pass_fd36db8c.json",
+      "passed": true,
+      "actual": "54474cab11c6438c480134807159f5104cf3d5a4bf67629c0aac313614186ad7"
+    },
+    {
+      "name": "prior_run_unchanged:verifier/runs/20261230T020529+0800_v5_pass_a8e619af.json",
+      "passed": true,
+      "actual": "b2f5fff4752c3a12dbfd62c0270a50d4a1e7ec580f7a22aaf09eb8e4527174a0"
+    },
+    {
+      "name": "prior_run_unchanged:verifier/runs/20261230T020558+0800_v5_pass_b7c4e6b7.json",
+      "passed": true,
+      "actual": "6087c9e8ab3ae2804c794a798bf4db0098c38e8db1fc4da4f1d5d7d0d5163116"
+    },
+    {
+      "name": "prior_run_unchanged:verifier/runs/20261230T031327+0800_v6_fail_2ef7b0f1.json",
+      "passed": true,
+      "actual": "089a0fcaca1ee2d58b529dce14d3a830bc64f057b276a3a8fa71ac7a1e982e7f"
+    },
+    {
+      "name": "internal_links_exist",
+      "passed": true,
+      "actual": [
+        "spark-one-xinghuo.md",
+        "confusion-register.md"
+      ]
+    },
+    {
+      "name": "spark_is_link_not_duplicate",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "privacy_labels_absent",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "privacy_email_absent",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "privacy_mobile_absent",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "no_raw_source_files_archived",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "overclaim_literals_absent",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "git_diff_check",
+      "passed": true,
+      "actual": "clean"
+    }
+  ],
+  "run_file": "verifier/runs/20261230T031414+0800_v6_pass_7f874df4.json"
+}
