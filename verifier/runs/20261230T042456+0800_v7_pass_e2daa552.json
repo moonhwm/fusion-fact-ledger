@@ -1559,11 +1559,6 @@
     {
       "name": "S55_publisher_exact",
       "passed": true,
-      "actual": null
-    },
-    {
-      "name": "S55_publisher_exact",
-      "passed": true,
       "actual": "瀚海聚能"
     },
     {
