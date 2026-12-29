@@ -1,0 +1,142 @@
+{
+  "schema": "fusion-device-verifier-criteria/v4",
+  "version": "v4",
+  "created_at": "2026-12-30T01:04:14+08:00",
+  "iteration_commit": "e528e7b701b5f13bf16091e932f97c7113a2eca9",
+  "base_tree": "3fefa4936716c093982daaed6eda89312d68701e",
+  "remote_base_head": "11d0854f711aef13163268563f13af1f0a89681d",
+  "target_index_version": "v0.4",
+  "iteration_note": "以e528e7b7本地提交为基线的v0.4候选及其后续同字节发布迭代；远端11d0854f与该基线同树，不使用滞后的origin/main作为内容基线。",
+  "roster_root": "/mnt/agents/work/sleepless-flower-under-sealevel",
+  "evidence_extract": {
+    "path": "/mnt/agents/work/sleepless-flower-under-sealevel/.research-cache/fusion-cfedr-2026-12-30-followup-extract.json",
+    "sha256": "99eb7a484ee4303ad6b59d8be1e6f7c547c8be0da4289bc6b2bd883c80a9d8fe"
+  },
+  "build_script": {
+    "path": "/mnt/agents/work/sleepless-flower-under-sealevel/.research-cache/fusion-cfedr-2026-12-30-followup-build.py",
+    "sha256": "da5cb4708bf0cbfcc80cc5fd81d82bed786dc72a1b4caa00897d7fd82db34d8c"
+  },
+  "build_result": {
+    "path": "/mnt/agents/work/sleepless-flower-under-sealevel/.research-cache/fusion-cfedr-2026-12-30-followup-build-result.json",
+    "sha256": "865b0c8fb9b2d04c5f4b07d27c595f5c9d3fe37b2449006819427efd0d9874a8"
+  },
+  "expected": {
+    "master_records": 22,
+    "institution_subjects": 13,
+    "source_sections": 45,
+    "status_counts": {
+      "operating": 11,
+      "under_construction": 4,
+      "installation_commissioning": 2,
+      "integrated_trial": 1,
+      "design_planned": 4
+    },
+    "sha256": {
+      "README.md": "38ecdccfc6b95f489bf9b877437e6a84db0b5da5361afd6f11b47d2700d8098a",
+      "ledger/device-institute-index.md": "3a302274af2dc2c4d3c5bc83c5e07ba6ad338ea5db06de53626df2a367b62443",
+      "ledger/confusion-register.md": "2f072fe2cdc755601b306b6206799236433236129070ae08871e2420c90e8d3b",
+      "verifier/README.md": "608c06b19bbf54c0e7da780dd75b2cef33d7b187f587f187da01ab3b60f5eb32",
+      "verifier/v4/verify.py": "87ec2ddc0d16fe53c7fa4d49e599ec97c596fc60a7aee48a80a533b06c85e8d0"
+    },
+    "old_git_blobs": {
+      "ledger/spark-one-xinghuo.md": "c919c33f5f2c071b3b8efda1eb963ae1a6bee060",
+      "ledger/new-programs-2026.md": "b3f9b6ff6c3ff0d68e1dd3a8799de900635bc5a7",
+      "ledger/名单同步-2026-12-29.md": "07aaf01584d53660412f804e1b227b041250be1d",
+      "ledger/名单同步-2026-12-29-220217.md": "4a6e118cf541f946d96894a2a16a5dc8e50706d1",
+      "ledger/名单同步-2026-12-29-221129.md": "cc8d29060c019ffe0facf66b41cb35b5e7488e84",
+      "ledger/名单同步-2026-12-29-222008.md": "8b9f10d2680525050b927626ebe77a996b0c0951"
+    },
+    "roster_sha256": {
+      "data/plasma_career_roster.json": "4cbfd255ba12e051e045360a9eab1a82c3e973979dba3b51f6b57deaadc27434",
+      "docs/等离子体与职业相关硕士名单.md": "d72c6870a0752b768a25e65430c830882263ec728d49257c89e45efcee9d0e51",
+      "verifier/v7/verify.py": "14f8d064845353033c210b54bdd2f24f853a2023dee3ca844b2e2aa4eb09efda",
+      "scripts/build_plasma_career_roster.py": "f26dd35cc5f55fbee600b0c930fee3cb0ae97756a5ec3ec46f1fb47ec899dee2"
+    },
+    "prior_verifier_sha256": {
+      "verifier/v1/verify.py": "4f78bcf40b46c79da1ed49c08a3d4429e0ce07b4e214697d2698efb9c3731800",
+      "verifier/v1/criteria.json": "0e4ce9467198fc1e0fe051411f0c3bf55c3dc1f72e6adaa7cf336d269ef3d700",
+      "verifier/v2/verify.py": "e2e316a136ff7d48dc37399c5cdcd47ddc07ef359d7c1356de755f248982e375",
+      "verifier/v2/criteria.json": "df7dd68f58c89392a4f54f1cb1a7f1522c460b5863a9bf2dd0b5690946b010ea",
+      "verifier/v3/verify.py": "0c021af1d11ed2a53c20a3bc5fabf5fd4059dfa891035d285af827a641462d2d",
+      "verifier/v3/criteria.json": "a8aa44feb89ba86dd461fa8dd1d45f2faa7653bd4737e006a839a6a7818f1da7"
+    },
+    "prior_run_sha256": {
+      "verifier/runs/20261229T231054+0800_v1_pass_5ab6c672.json": "2caad02cf58cdcc5882e8337b4897092b0e4c16e0b6e8da4ab59512ca829d6b8",
+      "verifier/runs/20261229T232753+0800_v2_pass_6ebedfb8.json": "20d395cddab92b10b46930225cd6f934c7ff0ef3764468bb4bfd70396e64caf5",
+      "verifier/runs/20261230T001622+0800_v3_pass_e8356312.json": "339fe3e7cd263c283f9a0d7e50c930a0caebe517604331f8946be25862446f77",
+      "verifier/runs/20261230T001730+0800_v3_pass_f7d1f74a.json": "a255713600a078f949ed7782bd85f54506c02d6bc99e24ff99d7d8a115646794"
+    },
+    "required_index_literals": [
+      "版本：**v0.4（非穷尽持续版）**",
+      "22项装置／设施、13个机构主体",
+      "本版22项主表",
+      "当前是否入22项主表",
+      "C-007～C-016、E-003",
+      "2025-07-30官方媒体仍称未来推动立项",
+      "能源研究院“自主立项项目”是面向CFEDR的科研课题支持",
+      "不是CFEDR工程正式立项批复",
+      "未获官方评审原文或批复闭合，不写成当前事实",
+      "科研课题自主立项不等于工程立项",
+      "S39～S45检索日期为2026-12-30",
+      "不生成“v7通过”结论"
+    ],
+    "forbidden_count_literals": [
+      "21项装置／设施、12个机构主体",
+      "本版21项主表",
+      "当前是否入21项主表",
+      "聚变装置—依托／建设机构总索引（21项，非穷尽）",
+      "| 聚变装置—机构总索引 | **21项，持续核查** |",
+      "版本：**v0.3（非穷尽持续版）**"
+    ],
+    "required_readme_literals": [
+      "聚变装置—依托／建设机构总索引（22项，非穷尽）",
+      "防串位登记（C-001~016）",
+      "| 聚变装置—机构总索引 | **22项，持续核查** |",
+      "上科大已列D-022",
+      "CFEDR已补强设计／预研",
+      "科研课题立项不等于工程立项",
+      "E-001→E-003"
+    ],
+    "forbidden_readme_literals": [
+      "聚变装置—依托／建设机构总索引（21项，非穷尽）",
+      "C-001~015",
+      "C-001～015",
+      "**21项，持续核查**"
+    ],
+    "required_confusion_literals": [
+      "## C-016 能源研究院自主立项科研课题不等于CFEDR工程正式立项",
+      "D-021保持`design_planned`",
+      "24KZS303",
+      "搜索端2026年日期不覆盖安徽报道2025-07-30及能源研究院页面2025-08-21的官方日期字段",
+      "不自动连接硕士入口"
+    ],
+    "verifier_index_literals": [
+      "| v1 | 2026-12-29T23:10:00+08:00 |",
+      "| v2 | 2026-12-29T23:24:00+08:00 |",
+      "| v3 | 2026-12-30T00:15:00+08:00 |",
+      "| v4 | 2026-12-30T01:04:14+08:00 |"
+    ],
+    "forbidden_overclaim_literals": [
+      "CFEDR已正式立项",
+      "CFEDR已经正式立项",
+      "CFEDR已开工",
+      "CFEDR已经开工",
+      "项目法人：中国科学院合肥物质科学研究院",
+      "项目法人：合肥综合性国家科学中心能源研究院",
+      "项目法人：聚变新能",
+      "项目法人：中国聚变能源有限公司"
+    ],
+    "forbidden_privacy_labels": [
+      "联系人",
+      "联系电话",
+      "手机号码",
+      "电子邮箱",
+      "身份证号",
+      "考生编号",
+      "报名号",
+      "学号",
+      "二维码",
+      "Set-Cookie"
+    ]
+  }
+}
