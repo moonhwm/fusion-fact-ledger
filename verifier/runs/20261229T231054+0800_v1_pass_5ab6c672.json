@@ -1,0 +1,444 @@
+{
+  "schema": "fusion-device-verifier-run/v1",
+  "timestamp": "2026-12-29T23:10:54.908+08:00",
+  "started_at": "2026-12-29T23:10:52.611+08:00",
+  "version": "v1",
+  "iteration_commit": "f7e40bef10a609d806d62e0742f65f1970709729",
+  "command": "python3 verifier/v1/verify.py",
+  "exit_code": 0,
+  "duration_ms": 2297.341,
+  "status": "PASS",
+  "checks_total": 72,
+  "checks_passed": 72,
+  "checks_failed": 0,
+  "errors": [],
+  "values": {
+    "master_records": 20,
+    "source_sections": 34,
+    "support_facilities": 2,
+    "old_blobs_checked": 6,
+    "roster_files_checked": 4
+  },
+  "checks": [
+    {
+      "name": "exists:README.md",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:ledger/device-institute-index.md",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "exists:ledger/confusion-register.md",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "iteration_sha256:README.md",
+      "passed": true,
+      "actual": "4512f3e843885577fe15ccfca00bd1ffe258384965a398b0a7e98c05f0067b7f"
+    },
+    {
+      "name": "iteration_sha256:ledger/confusion-register.md",
+      "passed": true,
+      "actual": "182bc424d31d57ef0588a6a7acfe2b9eed3f365881898a8ee3cba7238f0654cf"
+    },
+    {
+      "name": "iteration_sha256:ledger/device-institute-index.md",
+      "passed": true,
+      "actual": "02b7cc85f30310f30e22c45cbc6597ed2aa18d102c10843e33379034acb659b8"
+    },
+    {
+      "name": "master_row_count",
+      "passed": true,
+      "actual": 20
+    },
+    {
+      "name": "master_ids_sequential",
+      "passed": true,
+      "actual": [
+        "D-001",
+        "D-002",
+        "D-003",
+        "D-004",
+        "D-005",
+        "D-006",
+        "D-007",
+        "D-008",
+        "D-009",
+        "D-010",
+        "D-011",
+        "D-012",
+        "D-013",
+        "D-014",
+        "D-015",
+        "D-016",
+        "D-017",
+        "D-018",
+        "D-019",
+        "D-020"
+      ]
+    },
+    {
+      "name": "source_section_count",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "source_ids_sequential",
+      "passed": true,
+      "actual": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30",
+        "S31",
+        "S32",
+        "S33",
+        "S34"
+      ]
+    },
+    {
+      "name": "source_url_count_unique",
+      "passed": true,
+      "actual": 34
+    },
+    {
+      "name": "retrieval_date_present",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "status_definition:operating",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "status_definition:under_construction",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "status_definition:installation_commissioning",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "status_definition:integrated_trial",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "status_definition:design_planned",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "status_sum_20",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "master_support_facility_two",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "craft_non_tokamak",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "cfqs_split",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "best_roles_and_target",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "hh170_planning_q2",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "sunist2_single_cooperative_row",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "ntst_ctrfr_no_fusion_boundary",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:20项装置／设施、12个机构主体",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:预计2027年建成",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:预计2027年运行",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:预计2027年底建成",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:目标等效Q＞2",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:company_self_report",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:CFQS-T／CFQS",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:support_facility",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:NCST≠星火一号",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "required_literal:不生成“v7通过”结论",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "readme_device_directory",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "readme_device_queue",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "readme_confusion_range",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_001_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_002_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_003_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_004_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_005_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_006_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_007_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_008_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_009_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_010_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_011_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_012_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_C_013_once",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_E_001_present",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_E_002_present",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "confusion_E_003_present",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "e003_limited_not_reversed",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "old_blob:ledger/spark-one-xinghuo.md",
+      "passed": true,
+      "actual": "c919c33f5f2c071b3b8efda1eb963ae1a6bee060"
+    },
+    {
+      "name": "old_blob:ledger/new-programs-2026.md",
+      "passed": true,
+      "actual": "b3f9b6ff6c3ff0d68e1dd3a8799de900635bc5a7"
+    },
+    {
+      "name": "old_blob:ledger/名单同步-2026-12-29.md",
+      "passed": true,
+      "actual": "07aaf01584d53660412f804e1b227b041250be1d"
+    },
+    {
+      "name": "old_blob:ledger/名单同步-2026-12-29-220217.md",
+      "passed": true,
+      "actual": "4a6e118cf541f946d96894a2a16a5dc8e50706d1"
+    },
+    {
+      "name": "old_blob:ledger/名单同步-2026-12-29-221129.md",
+      "passed": true,
+      "actual": "cc8d29060c019ffe0facf66b41cb35b5e7488e84"
+    },
+    {
+      "name": "old_blob:ledger/名单同步-2026-12-29-222008.md",
+      "passed": true,
+      "actual": "8b9f10d2680525050b927626ebe77a996b0c0951"
+    },
+    {
+      "name": "roster_baseline:data/plasma_career_roster.json",
+      "passed": true,
+      "actual": "4cbfd255ba12e051e045360a9eab1a82c3e973979dba3b51f6b57deaadc27434"
+    },
+    {
+      "name": "roster_baseline:docs/等离子体与职业相关硕士名单.md",
+      "passed": true,
+      "actual": "d72c6870a0752b768a25e65430c830882263ec728d49257c89e45efcee9d0e51"
+    },
+    {
+      "name": "roster_baseline:verifier/v7/verify.py",
+      "passed": true,
+      "actual": "14f8d064845353033c210b54bdd2f24f853a2023dee3ca844b2e2aa4eb09efda"
+    },
+    {
+      "name": "roster_baseline:scripts/build_plasma_career_roster.py",
+      "passed": true,
+      "actual": "f26dd35cc5f55fbee600b0c930fee3cb0ae97756a5ec3ec46f1fb47ec899dee2"
+    },
+    {
+      "name": "internal_links_exist",
+      "passed": true,
+      "actual": [
+        "spark-one-xinghuo.md",
+        "confusion-register.md"
+      ]
+    },
+    {
+      "name": "spark_is_link_not_duplicate",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "cfedr_pending_not_master",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "privacy_labels_absent",
+      "passed": true,
+      "actual": []
+    },
+    {
+      "name": "privacy_email_absent",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "privacy_mobile_absent",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "name": "no_raw_source_files_archived",
+      "passed": true,
+      "actual": []
+    }
+  ],
+  "run_file": "verifier/runs/20261229T231054+0800_v1_pass_5ab6c672.json"
+}
