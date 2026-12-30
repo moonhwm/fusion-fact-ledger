@@ -2000,11 +2000,6 @@
       "actual": null
     },
     {
-      "name": "legacy_master_row_unchanged:D-024",
-      "passed": true,
-      "actual": null
-    },
-    {
       "name": "legacy_master_row_unchanged:D-025",
       "passed": true,
       "actual": null
